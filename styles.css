@@ -263,8 +263,15 @@ a{ color:inherit; }
 }
 .card:hover{ transform:translateY(-6px); box-shadow:var(--shadow-lg); }
 
-.card__media{ position:relative; min-height:260px; background:var(--c-bg-alt); }
+.card__media{ position:relative; min-height:260px; background:#f4ece6; }
 .card__media img{ width:100%; height:100%; object-fit:cover; }
+
+/* Card com imagem real: a imagem mantém sua proporção e acompanha a leitura */
+.card__media--photo{ display:block; }
+.card__media--photo img{
+  position:sticky; top:84px;
+  height:auto; aspect-ratio:900/779;
+}
 
 .card__placeholder{
   position:absolute; inset:0;
@@ -278,6 +285,19 @@ a{ color:inherit; }
 }
 .card--nasa   .card__placeholder{ background:linear-gradient(140deg,#3b1fa8,#1f8fff 65%,#06c9a9); }
 .card--simpei .card__placeholder{ background:linear-gradient(140deg,#06c9a9,#9ae600 70%,#ffb020); }
+
+.tag--win{
+  color:var(--c-violet);
+  border-color:rgba(109,74,255,.35);
+  background:rgba(109,74,255,.07);
+}
+
+.card__team{
+  margin:22px 0 0; padding-top:18px;
+  border-top:1px solid var(--c-line);
+  font-size:.84rem; color:var(--c-muted); line-height:1.6;
+}
+.card__team strong{ color:var(--c-ink-2); font-weight:600; }
 
 .card__badge{
   position:absolute; top:16px; left:16px;

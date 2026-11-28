@@ -104,51 +104,62 @@
 
       <!-- ---------- PROJETO 1: NASA SPACE APPS ---------- -->
       <article class="card card--nasa reveal">
-        <div class="card__media">
-          <!-- TODO: trocar por <img src="assets/nasa.jpg" alt="..."> -->
-          <div class="card__placeholder">
-            <span>🚀</span>
-            <small>assets/nasa.jpg</small>
-          </div>
+        <div class="card__media card__media--photo">
+          <img src="assets/deolhonofogo-mapa.jpg"
+               alt="Mapa do Brasil gerado pelo De Olho no Fogo: quanto mais escura a célula, mais o clima favorece o fogo naquela semana">
           <span class="card__badge">NASA Space Apps 2026</span>
         </div>
 
         <div class="card__body">
           <div class="card__tags">
             <span class="tag">Hackathon Internacional</span>
+            <span class="tag tag--win">4º lugar · Ouro Preto/MG</span>
             <span class="tag">2026</span>
           </div>
 
-          <h3 class="card__title">
-            <!-- TODO: nome do projeto -->
-            [NOME DO PROJETO]
-          </h3>
+          <h3 class="card__title">De Olho no Fogo</h3>
 
           <p class="card__desc">
-            <!-- TODO: 2–3 frases: qual desafio da NASA vocês pegaram, o que construíram, qual o resultado -->
-            Desafio escolhido: <strong>[NOME DO CHALLENGE]</strong>.
-            Descreva aqui o problema, a solução que o time construiu e o
-            diferencial técnico do protótipo.
+            Desafio <strong>“Harmonization of MODIS and VIIRS Hot Spots”</strong>, da NASA FIRMS.
+            Um globo aberto que junta os dois satélites num mapa só, explica em linguagem
+            simples o que está vendo e aponta onde o fogo pode vir em seguida.
           </p>
 
           <ul class="card__points">
-            <li><strong>Problema:</strong> [qual dor vocês atacaram]</li>
-            <li><strong>Solução:</strong> [o que vocês construíram]</li>
-            <li><strong>Meu papel:</strong> [ex: backend, modelo de dados, front]</li>
-            <li><strong>Resultado:</strong> [ex: finalista local, protótipo entregue]</li>
+            <li><strong>Problema:</strong> MODIS enxerga a 1&nbsp;km e VIIRS a 375&nbsp;m — o mesmo
+              incêndio é contado várias vezes e os focos pequenos escapam. Quem combate
+              o fogo não sabe qual número está certo.</li>
+            <li><strong>Solução:</strong> um pipeline que harmoniza os dois sensores numa grade
+              de 1&nbsp;km por dia solar. Os <strong>20,5 milhões</strong> de alertas de 2025 viram
+              <strong>7,26 milhões</strong> de focos contados uma única vez.</li>
+            <li><strong>Validação:</strong> a contagem acompanha a área queimada medida pela NASA
+              (MCD64A1), com concordância de <strong>0,84</strong>.</li>
+            <li><strong>Além do desafio:</strong> estimativa semanal de risco cruzando FIRMS com
+              NASA POWER — calor, ar seco, fogo recente e época do ano.</li>
+            <li><strong>Resultado:</strong> 4º lugar entre 14 equipes na etapa local de
+              Ouro Preto/MG, com o time Space Uai. A aplicação está no ar,
+              pública e gratuita.</li>
           </ul>
 
           <div class="card__stack">
-            <!-- TODO: ajustar tecnologias -->
-            <span class="chip">Python</span>
-            <span class="chip">Dados NASA</span>
-            <span class="chip">JavaScript</span>
+            <span class="chip">NASA FIRMS</span>
+            <span class="chip">NASA POWER</span>
+            <span class="chip">INPE</span>
+            <span class="chip">IBGE</span>
+            <span class="chip">Geoprocessamento</span>
           </div>
 
           <div class="card__links">
-            <a href="#" class="link-btn" target="_blank" rel="noopener">Repositório ↗</a>
-            <a href="#" class="link-btn link-btn--soft" target="_blank" rel="noopener">Página do projeto ↗</a>
+            <a href="https://deolhonofogo.estudiocrivy.com.br/" class="link-btn" target="_blank" rel="noopener">Abrir o app ↗</a>
+            <a href="https://www.spaceappschallenge.org/2026/find-a-team/space-uai/?tab=project" class="link-btn link-btn--soft" target="_blank" rel="noopener">Página no Space Apps ↗</a>
+            <a href="assets/de-olho-no-fogo-apresentacao.pdf" class="link-btn link-btn--soft" target="_blank" rel="noopener">Apresentação (PDF) ↗</a>
           </div>
+
+          <p class="card__team">
+            <strong>Equipe Space Uai:</strong> Wedny Lucas Fernandes · João Pedro N. H. Ribeiro ·
+            Mila Cristian de Paiva Martins · Kevilin Brites · Maria Heduarda Rosa Morais ·
+            Wander Marcos Fernandes
+          </p>
         </div>
       </article>
 
