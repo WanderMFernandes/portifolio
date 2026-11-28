@@ -55,3 +55,19 @@ Tamanho recomendado: 1200×800px, comprimidas (use squoosh.app).
 
 Alterada num só lugar — as variáveis no topo de `styles.css`:
 `--c-violet`, `--c-blue`, `--c-teal`, `--c-lime`, `--c-amber`, `--c-coral`.
+
+## Cache do navegador
+
+O GitHub Pages serve os arquivos com `cache-control: max-age=600`, então uma
+mudança no CSS pode demorar até 10 minutos para aparecer — ou não aparecer até
+um *hard refresh* (`Ctrl`/`Cmd` + `Shift` + `R`).
+
+Para evitar isso, `index.html` carrega o CSS e o JS com um número de versão:
+
+```html
+<link rel="stylesheet" href="styles.css?v=20261128">
+<script src="script.js?v=20261128"></script>
+```
+
+**Ao mexer no `styles.css` ou no `script.js`, troque esse número nos dois.**
+O navegador trata a nova URL como um arquivo diferente e baixa na hora.
