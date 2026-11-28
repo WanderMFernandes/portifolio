@@ -555,3 +555,83 @@ a{ color:inherit; }
 .contact__mail{ margin:-18px 0 28px; font-size:.95rem; }
 .contact__mail a{ color:var(--c-orange); text-decoration:none; border-bottom:1px solid rgba(240,110,74,.35); }
 .contact__mail a:hover{ border-bottom-color:var(--c-orange); }
+
+/* ============ LINHA DO TEMPO ============ */
+.timeline{
+  list-style:none; margin:0; padding:0;
+  position:relative;
+}
+.tl{
+  display:grid; grid-template-columns:130px minmax(0,1fr);
+  gap:28px;
+  padding:0 0 32px 0;
+  position:relative;
+}
+.tl:last-child{ padding-bottom:0; }
+
+/* linha vertical ligando os pontos */
+.tl::before{
+  content:''; position:absolute;
+  left:130px; top:11px; bottom:-11px;
+  width:1px; background:var(--c-line-soft);
+  transform:translateX(13px);
+}
+.tl:last-child::before{ display:none; }
+
+/* o ponto */
+.tl__body::before{
+  content:''; position:absolute;
+  left:130px; top:7px;
+  width:9px; height:9px; border-radius:50%;
+  transform:translateX(9.5px);
+  background:var(--c-panel);
+  border:2px solid var(--c-clay);
+}
+.tl--highlight .tl__body::before{
+  background:var(--c-orange);
+  border-color:var(--c-orange);
+  box-shadow:0 0 14px 2px rgba(240,110,74,.5);
+}
+
+.tl__when{
+  font-family:var(--font-display); font-weight:600;
+  font-size:.7rem; letter-spacing:.16em; text-transform:uppercase;
+  color:var(--c-muted); padding-top:3px;
+  text-align:right;
+}
+.tl--highlight .tl__when{ color:var(--c-orange); }
+
+.tl__body{ padding-left:10px; }
+.tl__title{
+  font-family:var(--font-display); font-weight:600;
+  font-size:1.05rem; letter-spacing:-.01em;
+  margin:0 0 6px;
+}
+.tl__desc{ margin:0; font-size:.92rem; color:var(--c-text-2); max-width:62ch; }
+.tl__desc strong{ color:var(--c-text); font-weight:600; }
+
+@media (max-width:640px){
+  .tl{ grid-template-columns:1fr; gap:8px; padding-bottom:28px; }
+  .tl::before{ left:0; transform:none; top:28px; }
+  .tl__body::before{ left:0; transform:none; top:30px; display:none; }
+  .tl__when{ text-align:left; }
+  .tl__body{ padding-left:16px; border-left:1px solid var(--c-line-soft); }
+}
+
+/* ============ TROCA DE IDIOMA ============ */
+.nav__lang{
+  font-family:var(--font-display); font-weight:600;
+  font-size:.68rem !important; letter-spacing:.14em;
+  border:1px solid var(--c-line-soft);
+  padding:6px 11px; border-radius:6px;
+  color:var(--c-muted) !important;
+  transition:color .2s, border-color .2s !important;
+}
+.nav__lang:hover{ color:var(--c-orange) !important; border-color:var(--c-orange); }
+
+/* nome original do projeto + tradução entre parênteses */
+.card__title-en{
+  display:block; margin-top:4px;
+  font-family:var(--font-body); font-weight:400;
+  font-size:.86rem; color:var(--c-muted); letter-spacing:0;
+}

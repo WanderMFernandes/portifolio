@@ -7,7 +7,8 @@ científica na UFOP.
 ## Estrutura
 
 ```
-index.html    # todo o conteúdo (editar os blocos marcados com TODO)
+index.html    # versão em português (editar os blocos marcados com TODO)
+en.html       # versão em inglês — espelho do index.html
 styles.css    # estilos + paleta (variáveis CSS no topo do arquivo)
 script.js     # menu mobile, animações de scroll, contadores
 assets/       # imagens, PDF do currículo, etc.
@@ -69,5 +70,15 @@ Para evitar isso, `index.html` carrega o CSS e o JS com um número de versão:
 <script src="script.js?v=20261128"></script>
 ```
 
-**Ao mexer no `styles.css` ou no `script.js`, troque esse número nos dois.**
+**Ao mexer no `styles.css` ou no `script.js`, troque esse número — nos dois
+arquivos HTML (`index.html` e `en.html`).**
 O navegador trata a nova URL como um arquivo diferente e baixa na hora.
+
+## Duas línguas
+
+O site tem duas páginas independentes que compartilham o mesmo CSS e JS:
+`index.html` (português) e `en.html` (inglês). O botão PT/EN no menu troca
+entre elas.
+
+**Ao editar o conteúdo, lembre de aplicar a mudança nos dois arquivos** — não
+há tradução automática, são dois HTMLs de verdade.

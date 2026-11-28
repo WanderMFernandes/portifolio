@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wander Fernandes — Science, Innovation and Technology</title>
+<meta name="description" content="Portfolio of hackathon projects (NASA Space Apps 2026, SIMPEI 2026) and undergraduate research at UFOP, Brazil.">
+
+<link rel="alternate" hreflang="pt-BR" href="index.html">
+<link rel="alternate" hreflang="en" href="en.html">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Wander Fernandes — Science, Innovation and Technology">
+<meta property="og:description" content="Hackathon projects and scientific research.">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#1b1310">
+<link rel="stylesheet" href="styles.css?v=20261128d">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="container nav__inner">
+    <a href="#top" class="nav__logo">
+      <span class="nav__dot"></span>
+      Wander<span class="nav__logo-light">Fernandes</span>
+    </a>
+    <nav class="nav__links" aria-label="Main navigation">
+      <a href="#projetos">Projects</a>
+      <a href="#pesquisa">Research</a>
+      <a href="#documentos">Documents</a>
+      <a href="#trajetoria">Timeline</a>
+      <a href="#sobre">About</a>
+      <a href="index.html" class="nav__lang" hreflang="pt-BR" lang="pt-BR">PT</a>
+      <a href="#contato" class="nav__cta">Contact</a>
+    </nav>
+    <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="container hero__inner">
+   <div class="hero__top">
+    <div>
+    <p class="hero__eyebrow reveal">
+      <span class="pill pill--live">Open to projects</span>
+    </p>
+
+    <h1 class="hero__title reveal">
+      Turning <span class="grad grad--a">science</span><br>
+      into <span class="grad grad--b">technology</span> that solves
+      <span class="grad grad--c">real problems</span>.
+    </h1>
+
+    <p class="hero__lead reveal">
+      <strong>Physics (BSc)</strong> student at the Federal University of Ouro Preto,
+      Brazil. I work where scientific research meets building things — from
+      two-dimensional materials in the lab to international hackathons.
+    </p>
+
+    </div>
+
+    <div class="hero__avatar reveal">
+      <img src="assets/foto.jpg" alt="Portrait of Wander Fernandes">
+    </div>
+   </div>
+
+    <div class="hero__actions reveal">
+      <a href="#projetos" class="btn btn--primary">See projects</a>
+      <a href="#contato" class="btn btn--ghost">Get in touch</a>
+    </div>
+
+    <dl class="stats reveal">
+      <div class="stat">
+        <dt>Hackathons</dt>
+        <dd><span class="counter" data-to="2">0</span></dd>
+      </div>
+      <div class="stat">
+        <dt>Projects delivered</dt>
+        <dd><span class="counter" data-to="3">0</span></dd>
+      </div>
+      <div class="stat">
+        <dt>Research project</dt>
+        <dd><span class="counter" data-to="1">0</span><span class="stat__unit">UFOP</span></dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="section" id="projetos">
+  <div class="container">
+    <header class="section__head reveal">
+      <div class="section__bar">
+        <span class="section__kicker">Hackathons</span>
+        <span class="section__rule"></span>
+        <span class="section__num">01</span>
+      </div>
+      <h2 class="section__title">Hackathon projects</h2>
+      <p class="section__sub">
+        Built under pressure, as a team, from the problem all the way to a working prototype.
+      </p>
+    </header>
+
+    <div class="projects">
+
+      <!-- ---------- NASA SPACE APPS ---------- -->
+      <article class="card card--nasa reveal">
+        <div class="card__media card__media--photo">
+          <img src="assets/deolhonofogo-mapa.jpg"
+               alt="Map of Brazil produced by De Olho no Fogo: the darker the cell, the more the weather favours fire that week">
+          <span class="card__badge">NASA Space Apps 2026</span>
+        </div>
+
+        <div class="card__body">
+          <div class="card__tags">
+            <span class="tag">International hackathon</span>
+            <span class="tag tag--win">4th place · Ouro Preto, Brazil</span>
+            <span class="tag">2026</span>
+          </div>
+
+          <h3 class="card__title">De Olho no Fogo <span class="card__title-en">(Eyes on the Fire)</span></h3>
+
+          <p class="card__desc">
+            NASA FIRMS challenge <strong>“Harmonization of MODIS and VIIRS Hot Spots”</strong>.
+            An open globe that brings the two satellites together on a single map,
+            explains what it is showing in plain language, and points to where fire
+            may come next.
+          </p>
+
+          <ul class="card__points">
+            <li><strong>Problem:</strong> MODIS sees at 1&nbsp;km and VIIRS at 375&nbsp;m — the same
+              fire gets counted several times while small ones slip through. The people
+              fighting the fire cannot tell which number is right.</li>
+            <li><strong>Solution:</strong> a pipeline that harmonises both sensors on a 1&nbsp;km
+              grid by solar day. The <strong>20.5 million</strong> alerts from 2025 become
+              <strong>7.26 million</strong> hotspots, each counted once.</li>
+            <li><strong>Validation:</strong> the count tracks NASA's own burned-area product
+              (MCD64A1), with an agreement of <strong>0.84</strong>.</li>
+            <li><strong>Beyond the challenge:</strong> a weekly fire-risk estimate combining FIRMS
+              with NASA POWER — heat, dry air, recent fire and time of year.</li>
+            <li><strong>Result:</strong> 4th place out of 14 teams at the Ouro Preto local
+              event, with team Space Uai. The application is live, public and free.</li>
+          </ul>
+
+          <div class="card__stack">
+            <span class="chip">NASA FIRMS</span>
+            <span class="chip">NASA POWER</span>
+            <span class="chip">INPE</span>
+            <span class="chip">IBGE</span>
+            <span class="chip">Geospatial processing</span>
+          </div>
+
+          <div class="card__links">
+            <a href="https://deolhonofogo.estudiocrivy.com.br/" class="link-btn" target="_blank" rel="noopener">Open the app ↗</a>
+            <a href="https://www.spaceappschallenge.org/2026/find-a-team/space-uai/?tab=project" class="link-btn link-btn--soft" target="_blank" rel="noopener">Space Apps page ↗</a>
+            <a href="assets/de-olho-no-fogo-apresentacao.pdf" class="link-btn link-btn--soft" target="_blank" rel="noopener">Slides (PDF) ↗</a>
+          </div>
+
+          <p class="card__team">
+            <strong>Team Space Uai:</strong> Wedny Lucas Fernandes · João Pedro N. H. Ribeiro ·
+            Mila Cristian de Paiva Martins · Kevilin Brites · Maria Heduarda Rosa Morais ·
+            Wander Marcos Fernandes
+          </p>
+        </div>
+      </article>
+
+      <!-- ---------- SIMPEI ---------- -->
+      <article class="card card--simpei reveal">
+        <div class="card__media card__media--photo">
+          <img src="assets/rota-segura-mapa.jpg"
+               alt="Illustrative map of Barão de Cocais showing the self-rescue zone, the secondary zone, meeting points and escape routes">
+          <span class="card__badge">II SIMPEI 2026</span>
+        </div>
+
+        <div class="card__body">
+          <div class="card__tags">
+            <span class="tag">Mining hackathon</span>
+            <span class="tag">EMBRAPII UFOP</span>
+            <span class="tag">2026</span>
+          </div>
+
+          <h3 class="card__title">Rota Segura <span class="card__title-en">(Safe Route)</span></h3>
+
+          <p class="card__desc">
+            Mining Hackathon of the <strong>II SIMPEI</strong>, at the EMBRAPII UFOP unit.
+            An alert and evacuation system for communities living downstream of tailings
+            dams — designed around Barão de Cocais, Brazil.
+          </p>
+
+          <ul class="card__points">
+            <li><strong>Problem:</strong> when a dam fails, residents have minutes to decide.
+              A generic alert says there is a risk, but not where <em>that person</em>
+              should run — and whoever lives in the self-rescue zone cannot afford to
+              spend time looking for the answer.</li>
+            <li><strong>Cell-tower alert:</strong> Civil Defence broadcasts through the local
+              tower. The phone rings like a siren even on silent, with no sign-up and
+              no credit needed, and only people inside the risk area receive it.</li>
+            <li><strong>Personal route bot:</strong> the resident sends their address over
+              WhatsApp once. The bot locates the house, identifies the zone and replies
+              with their own route — as text, audio and map — pointing to the nearest
+              meeting point.</li>
+            <li><strong>Community per city:</strong> an announcements group where only Civil
+              Defence, the city hall and the mining company can post, plus moderated
+              neighbourhood groups for questions and reports (a closed street, roadworks
+              on the way).</li>
+            <li><strong>Sinal Verde guide:</strong> a six-page safety manual in phone format
+              covering dam failure, landslide and flood, for schools and for the
+              community. Distributed through QR-code signs in squares, schools, health
+              centres and bus stops.</li>
+          </ul>
+
+          <div class="card__stack">
+            <span class="chip">WhatsApp</span>
+            <span class="chip">Cell-tower alert</span>
+            <span class="chip">Geospatial processing</span>
+            <span class="chip">Service design</span>
+          </div>
+
+          <div class="card__links">
+            <a href="assets/rota-segura-apresentacao.pdf" class="link-btn" target="_blank" rel="noopener">Slides (PDF) ↗</a>
+            <a href="assets/guia-sinal-verde.pdf" class="link-btn link-btn--soft" target="_blank" rel="noopener">Sinal Verde guide (PDF) ↗</a>
+            <a href="assets/rota-segura-video.mp4" class="link-btn link-btn--soft" target="_blank" rel="noopener">Video (20s) ↗</a>
+          </div>
+
+          <p class="card__team">
+            <strong>Team Sinal Verde:</strong> Laura Miranda Nascimento ·
+            Leyene Sherly Araujo Silva · Wander Marcos Fernandes · Wiliam Pereira Papa
+          </p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESEARCH ============ -->
+<section class="section section--alt" id="pesquisa">
+  <div class="container">
+    <header class="section__head reveal">
+      <div class="section__bar">
+        <span class="section__kicker">Research</span>
+        <span class="section__rule"></span>
+        <span class="section__num">02</span>
+      </div>
+      <h2 class="section__title">Undergraduate research — UFOP</h2>
+      <p class="section__sub">
+        Experimental research on two-dimensional materials, carried out during the
+        Physics BSc at the UFOP Department of Physics.
+      </p>
+    </header>
+
+    <div class="research reveal">
+      <div class="research__main">
+        <span class="pill pill--science">Physics BSc · UFOP</span>
+
+        <h3 class="research__title">
+          Identifying the number of layers in few-layer exfoliable materials
+          through optical microscopy
+        </h3>
+
+        <p class="research__meta">
+          Supervisor: <strong>Prof. Juliana Caldeira Brant</strong> ·
+          November 2024 to September 2025 ·
+          Undergraduate Research Programme (PIP), funded by UFOP ·
+          Department of Physics, ICEB
+        </p>
+
+        <figure class="research__figure">
+          <img src="assets/ic-flocos.jpg"
+               alt="Optical microscopy images of three molybdenum disulfide flakes on gel-pak, with numbered regions and their contrast values">
+          <figcaption>
+            MoS₂ flakes on gel-pak. Each numbered region has its contrast measured
+            against the substrate.
+          </figcaption>
+        </figure>
+
+        <div class="research__text">
+          <h4>Goal</h4>
+          <p>
+            Two-dimensional materials such as graphene and transition-metal
+            dichalcogenides change behaviour with the number of layers, so measuring
+            that thickness is a mandatory step. The reliable techniques — AFM, Raman,
+            electron microscopy — are expensive and slow. The question behind this
+            work: can the number of layers be identified from the
+            <strong>optical contrast</strong> of a microscope image alone?
+          </p>
+
+          <h4>Method</h4>
+          <p>
+            Samples prepared by mechanical exfoliation and mapped under an optical
+            microscope. Images were analysed in <strong>ImageJ</strong>, extracting the
+            intensity profile of each region and computing contrast through
+            <em>C = 1 − I<sub>f</sub>/I<sub>s</sub></em>, the ratio between the light
+            from the flake and from the substrate. The graphene samples turned out to
+            be contaminated with adhesive residue, which ruled out AFM — the work
+            continued with MoS₂ and WS₂ on gel-pak. In parallel, Raman spectroscopy at
+            the UFOP Department of Physics Raman Laboratory, fitting Lorentzian peaks
+            in <strong>Fytik</strong> to measure the distance between the
+            A<sub>1g</sub> and E<sub>2g</sub> modes.
+          </p>
+
+          <h4>Results</h4>
+          <p>
+            Eight MoS₂ flakes and three WS₂ flakes were measured, for a total of
+            <strong>40 analysed regions</strong>. Plotting contrast against the
+            A<sub>1g</sub> − E<sub>2g</sub> distance revealed three distinct clusters,
+            consistent with monolayers, bilayers and thicker flakes. The conclusion is
+            that optical contrast works as a fast, non-destructive way to tell
+            monolayers from bilayers — precisely the range where Raman is reliable.
+            Above that the spectral responses overlap, and the next step is AFM to
+            measure thickness directly. <strong>The project was extended for another
+            year.</strong>
+          </p>
+        </div>
+
+        <div class="card__stack">
+          <span class="chip">ImageJ</span>
+          <span class="chip">Fytik</span>
+          <span class="chip">Raman spectroscopy</span>
+          <span class="chip">Optical microscopy</span>
+          <span class="chip">2D materials</span>
+        </div>
+
+        <div class="card__links">
+          <a href="assets/relatorio-ic.pdf" class="link-btn" target="_blank" rel="noopener">Final report (PDF, in Portuguese) ↗</a>
+        </div>
+      </div>
+
+      <aside class="research__side">
+        <h4 class="research__side-title">Skills developed</h4>
+        <ul class="skills">
+          <li>Preparing and characterising 2D samples</li>
+          <li>Optical microscopy and image analysis</li>
+          <li>Raman spectroscopy and peak fitting</li>
+          <li>Quantitative data analysis</li>
+          <li>Scientific method and academic writing</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DOCUMENTS ============ -->
+<section class="section" id="documentos">
+  <div class="container">
+    <header class="section__head reveal">
+      <div class="section__bar">
+        <span class="section__kicker">Documents</span>
+        <span class="section__rule"></span>
+        <span class="section__num">03</span>
+      </div>
+      <h2 class="section__title">Project files</h2>
+      <p class="section__sub">
+        Slides, report and materials produced. All open, no sign-up. Documents are in Portuguese.
+      </p>
+    </header>
+
+    <ul class="docs reveal">
+      <li class="doc">
+        <a class="doc__link" href="assets/relatorio-ic.pdf" target="_blank" rel="noopener">
+          <span class="doc__type">PDF</span>
+          <span class="doc__info">
+            <strong class="doc__name">Undergraduate Research — Final Report</strong>
+            <span class="doc__desc">Identifying the number of layers through optical microscopy · UFOP, 2025</span>
+          </span>
+          <span class="doc__meta">12 pages · 511 KB</span>
+        </a>
+      </li>
+
+      <li class="doc">
+        <a class="doc__link" href="assets/de-olho-no-fogo-apresentacao.pdf" target="_blank" rel="noopener">
+          <span class="doc__type">PDF</span>
+          <span class="doc__info">
+            <strong class="doc__name">De Olho no Fogo — Slides</strong>
+            <span class="doc__desc">NASA Space Apps Challenge 2026 pitch · team Space Uai</span>
+          </span>
+          <span class="doc__meta">7 slides · 5.0 MB</span>
+        </a>
+      </li>
+
+      <li class="doc">
+        <a class="doc__link" href="assets/rota-segura-apresentacao.pdf" target="_blank" rel="noopener">
+          <span class="doc__type">PDF</span>
+          <span class="doc__info">
+            <strong class="doc__name">Rota Segura — Slides</strong>
+            <span class="doc__desc">II SIMPEI Mining Hackathon pitch · team Sinal Verde</span>
+          </span>
+          <span class="doc__meta">6 slides · 1.6 MB</span>
+        </a>
+      </li>
+
+      <li class="doc">
+        <a class="doc__link" href="assets/guia-sinal-verde.pdf" target="_blank" rel="noopener">
+          <span class="doc__type">PDF</span>
+          <span class="doc__info">
+            <strong class="doc__name">Sinal Verde Guide</strong>
+            <span class="doc__desc">Safety manual for dam failure, landslide and flood</span>
+          </span>
+          <span class="doc__meta">6 pages · 181 KB</span>
+        </a>
+      </li>
+
+      <li class="doc">
+        <a class="doc__link" href="assets/rota-segura-video.mp4" target="_blank" rel="noopener">
+          <span class="doc__type doc__type--video">MP4</span>
+          <span class="doc__info">
+            <strong class="doc__name">Rota Segura — Demo video</strong>
+            <span class="doc__desc">Demonstration of the bot that sends each resident their own safe route</span>
+          </span>
+          <span class="doc__meta">20 s · 1.1 MB</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ TIMELINE ============ -->
+<section class="section section--alt" id="trajetoria">
+  <div class="container">
+    <header class="section__head reveal">
+      <div class="section__bar">
+        <span class="section__kicker">Timeline</span>
+        <span class="section__rule"></span>
+        <span class="section__num">04</span>
+      </div>
+      <h2 class="section__title">How I got here</h2>
+    </header>
+
+    <ol class="timeline reveal">
+      <li class="tl">
+        <span class="tl__when">Ongoing</span>
+        <div class="tl__body">
+          <h3 class="tl__title">BSc in Physics</h3>
+          <p class="tl__desc">
+            Federal University of Ouro Preto · Institute of Exact and Biological Sciences
+          </p>
+        </div>
+      </li>
+
+      <li class="tl">
+        <span class="tl__when">Nov 2024</span>
+        <div class="tl__body">
+          <h3 class="tl__title">Undergraduate research begins</h3>
+          <p class="tl__desc">
+            Undergraduate Research Programme (PIP), funded by UFOP, at the Department
+            of Physics, supervised by Prof. Juliana Caldeira Brant. Topic: identifying
+            the number of layers in exfoliable materials through optical contrast.
+          </p>
+        </div>
+      </li>
+
+      <li class="tl">
+        <span class="tl__when">Sep 2025</span>
+        <div class="tl__body">
+          <h3 class="tl__title">Final report and research extension</h3>
+          <p class="tl__desc">
+            First cycle closed with 40 MoS₂ regions analysed and the correlation
+            between optical contrast and Raman spectroscopy established.
+            <strong>The project was extended for another year.</strong>
+          </p>
+        </div>
+      </li>
+
+      <li class="tl">
+        <span class="tl__when">2026</span>
+        <div class="tl__body">
+          <h3 class="tl__title">II SIMPEI — Mining Hackathon</h3>
+          <p class="tl__desc">
+            EMBRAPII UFOP unit. Project <strong>Rota Segura</strong>, with team Sinal
+            Verde: alert and evacuation for communities living below tailings dams.
+          </p>
+        </div>
+      </li>
+
+      <li class="tl tl--highlight">
+        <span class="tl__when">2026</span>
+        <div class="tl__body">
+          <h3 class="tl__title">NASA Space Apps Challenge</h3>
+          <p class="tl__desc">
+            Project <strong>De Olho no Fogo</strong>, with team Space Uai.
+            <strong>4th place out of 14 teams</strong> at the Ouro Preto event.
+          </p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="section" id="sobre">
+  <div class="container">
+    <div class="about reveal">
+      <div class="about__photo">
+        <img src="assets/foto.jpg" alt="Portrait of Wander Fernandes">
+      </div>
+      <div class="about__text">
+        <div class="section__bar">
+        <span class="section__kicker">About me</span>
+        <span class="section__rule"></span>
+        <span class="section__num">05</span>
+      </div>
+        <h2 class="section__title">Who is behind this</h2>
+        <p>
+          <!-- TODO: tradução do parágrafo pessoal, assim que o texto em português existir -->
+          Write here who you are, what drives you in science and technology, and
+          where you want to go. Mention your degree, UFOP, and the kind of problem
+          you enjoy solving.
+        </p>
+        <p>
+          Outside the code: [TODO: a personal touch — interests, hobbies].
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section section--contact" id="contato">
+  <div class="container">
+    <div class="contact reveal">
+      <h2 class="contact__title">Let's build something?</h2>
+      <p class="contact__sub">
+        Open to collaborations, research, hackathons and opportunities.
+      </p>
+      <p class="contact__mail"><a href="mailto:wanderfernandes1258@gmail.com">wanderfernandes1258@gmail.com</a></p>
+
+      <div class="contact__links">
+        <a class="btn btn--primary" href="mailto:wanderfernandes1258@gmail.com">Email</a>
+        <a class="btn btn--ghost" href="https://github.com/WanderMFernandes" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn btn--ghost" href="https://www.linkedin.com/in/wander-fernandes-4211b2266/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <span>© <span id="year">2026</span> Wander Fernandes</span>
+    <span class="footer__made">Built with plain HTML, CSS and JS</span>
+  </div>
+</footer>
+
+<script src="script.js?v=20261128d"></script>
+</body>
+</html>
