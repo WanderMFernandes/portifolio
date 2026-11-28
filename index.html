@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wander Fernandes — Ciência, Inovação e Tecnologia</title>
+<meta name="description" content="Portfólio de projetos em hackathons (NASA Space Apps 2026, SIMPEI 2026) e iniciação científica na UFOP.">
+
+<!-- Open Graph (link preview no WhatsApp/LinkedIn) -->
+<meta property="og:title" content="Wander Fernandes — Ciência, Inovação e Tecnologia">
+<meta property="og:description" content="Projetos de hackathon e pesquisa científica.">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Pular para o conteúdo</a>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="container nav__inner">
+    <a href="#top" class="nav__logo">
+      <span class="nav__dot"></span>
+      Wander<span class="nav__logo-light">Fernandes</span>
+    </a>
+    <nav class="nav__links" aria-label="Navegação principal">
+      <a href="#projetos">Projetos</a>
+      <a href="#pesquisa">Pesquisa</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato" class="nav__cta">Contato</a>
+    </nav>
+    <button class="nav__burger" id="burger" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="hero__blobs" aria-hidden="true">
+    <span class="blob blob--1"></span>
+    <span class="blob blob--2"></span>
+    <span class="blob blob--3"></span>
+  </div>
+
+  <div class="container hero__inner">
+    <p class="hero__eyebrow reveal">
+      <span class="pill pill--live">Disponível para projetos</span>
+    </p>
+
+    <h1 class="hero__title reveal">
+      Transformando <span class="grad grad--a">ciência</span><br>
+      em <span class="grad grad--b">tecnologia</span> que resolve
+      <span class="grad grad--c">problemas reais</span>.
+    </h1>
+
+    <p class="hero__lead reveal">
+      <!-- TODO: 2 linhas sobre você. Ex: curso, universidade, área de interesse -->
+      Estudante de [SEU CURSO] na UFOP. Trabalho na fronteira entre pesquisa
+      científica e desenvolvimento de software — de hackathons internacionais
+      a iniciação científica.
+    </p>
+
+    <div class="hero__actions reveal">
+      <a href="#projetos" class="btn btn--primary">Ver projetos</a>
+      <a href="#contato" class="btn btn--ghost">Entrar em contato</a>
+    </div>
+
+    <dl class="stats reveal">
+      <div class="stat">
+        <dt>Hackathons</dt>
+        <dd><span class="counter" data-to="2">0</span></dd>
+      </div>
+      <div class="stat">
+        <dt>Projetos entregues</dt>
+        <dd><span class="counter" data-to="3">0</span></dd>
+      </div>
+      <div class="stat">
+        <dt>Iniciação científica</dt>
+        <dd><span class="counter" data-to="1">0</span><span class="stat__unit">UFOP</span></dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
+<!-- ============ PROJETOS ============ -->
+<section class="section" id="projetos">
+  <div class="container">
+    <header class="section__head reveal">
+      <span class="section__kicker">01 — Hackathons</span>
+      <h2 class="section__title">Projetos de hackathon</h2>
+      <p class="section__sub">
+        Soluções construídas sob pressão, em equipe, do problema ao protótipo funcional.
+      </p>
+    </header>
+
+    <div class="projects">
+
+      <!-- ---------- PROJETO 1: NASA SPACE APPS ---------- -->
+      <article class="card card--nasa reveal">
+        <div class="card__media">
+          <!-- TODO: trocar por <img src="assets/nasa.jpg" alt="..."> -->
+          <div class="card__placeholder">
+            <span>🚀</span>
+            <small>assets/nasa.jpg</small>
+          </div>
+          <span class="card__badge">NASA Space Apps 2026</span>
+        </div>
+
+        <div class="card__body">
+          <div class="card__tags">
+            <span class="tag">Hackathon Internacional</span>
+            <span class="tag">2026</span>
+          </div>
+
+          <h3 class="card__title">
+            <!-- TODO: nome do projeto -->
+            [NOME DO PROJETO]
+          </h3>
+
+          <p class="card__desc">
+            <!-- TODO: 2–3 frases: qual desafio da NASA vocês pegaram, o que construíram, qual o resultado -->
+            Desafio escolhido: <strong>[NOME DO CHALLENGE]</strong>.
+            Descreva aqui o problema, a solução que o time construiu e o
+            diferencial técnico do protótipo.
+          </p>
+
+          <ul class="card__points">
+            <li><strong>Problema:</strong> [qual dor vocês atacaram]</li>
+            <li><strong>Solução:</strong> [o que vocês construíram]</li>
+            <li><strong>Meu papel:</strong> [ex: backend, modelo de dados, front]</li>
+            <li><strong>Resultado:</strong> [ex: finalista local, protótipo entregue]</li>
+          </ul>
+
+          <div class="card__stack">
+            <!-- TODO: ajustar tecnologias -->
+            <span class="chip">Python</span>
+            <span class="chip">Dados NASA</span>
+            <span class="chip">JavaScript</span>
+          </div>
+
+          <div class="card__links">
+            <a href="#" class="link-btn" target="_blank" rel="noopener">Repositório ↗</a>
+            <a href="#" class="link-btn link-btn--soft" target="_blank" rel="noopener">Página do projeto ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- ---------- PROJETO 2: SIMPEI ---------- -->
+      <article class="card card--simpei reveal">
+        <div class="card__media">
+          <div class="card__placeholder">
+            <span>⚙️</span>
+            <small>assets/simpei.jpg</small>
+          </div>
+          <span class="card__badge">SIMPEI 2026</span>
+        </div>
+
+        <div class="card__body">
+          <div class="card__tags">
+            <span class="tag">Hackathon</span>
+            <span class="tag">2026</span>
+          </div>
+
+          <h3 class="card__title">[NOME DO PROJETO]</h3>
+
+          <p class="card__desc">
+            <!-- TODO: contexto do SIMPEI + o que vocês fizeram -->
+            Descreva o tema do SIMPEI 2026, o problema proposto e a solução
+            desenvolvida pelo time.
+          </p>
+
+          <ul class="card__points">
+            <li><strong>Problema:</strong> [...]</li>
+            <li><strong>Solução:</strong> [...]</li>
+            <li><strong>Meu papel:</strong> [...]</li>
+            <li><strong>Resultado:</strong> [...]</li>
+          </ul>
+
+          <div class="card__stack">
+            <span class="chip">[Tech 1]</span>
+            <span class="chip">[Tech 2]</span>
+            <span class="chip">[Tech 3]</span>
+          </div>
+
+          <div class="card__links">
+            <a href="#" class="link-btn" target="_blank" rel="noopener">Repositório ↗</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ PESQUISA / IC ============ -->
+<section class="section section--alt" id="pesquisa">
+  <div class="container">
+    <header class="section__head reveal">
+      <span class="section__kicker">02 — Pesquisa</span>
+      <h2 class="section__title">Iniciação científica — UFOP</h2>
+      <p class="section__sub">
+        Pesquisa acadêmica aplicada, com método, dados e resultados reproduzíveis.
+      </p>
+    </header>
+
+    <div class="research reveal">
+      <div class="research__main">
+        <span class="pill pill--science">Universidade Federal de Ouro Preto</span>
+
+        <h3 class="research__title">
+          <!-- TODO: título da pesquisa -->
+          [TÍTULO DA SUA PESQUISA]
+        </h3>
+
+        <p class="research__meta">
+          <!-- TODO -->
+          Orientação: [NOME DO ORIENTADOR] · Período: [MÊS/ANO – MÊS/ANO] ·
+          Área: [ÁREA]
+        </p>
+
+        <div class="research__text">
+          <h4>Objetivo</h4>
+          <p>[TODO: qual pergunta a pesquisa buscou responder]</p>
+
+          <h4>Metodologia</h4>
+          <p>[TODO: como você fez — coleta de dados, experimentos, simulação, ferramentas]</p>
+
+          <h4>Resultados</h4>
+          <p>[TODO: o que você descobriu / entregou. Números ajudam muito aqui]</p>
+        </div>
+
+        <div class="card__stack">
+          <span class="chip">[Ferramenta 1]</span>
+          <span class="chip">[Ferramenta 2]</span>
+        </div>
+
+        <div class="card__links">
+          <a href="#" class="link-btn" target="_blank" rel="noopener">Resumo / artigo (PDF) ↗</a>
+        </div>
+      </div>
+
+      <aside class="research__side">
+        <h4 class="research__side-title">Competências desenvolvidas</h4>
+        <ul class="skills">
+          <!-- TODO: ajustar -->
+          <li>Método científico &amp; escrita acadêmica</li>
+          <li>Análise e visualização de dados</li>
+          <li>Programação aplicada à pesquisa</li>
+          <li>Trabalho em equipe multidisciplinar</li>
+          <li>Apresentação de resultados</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SOBRE ============ -->
+<section class="section" id="sobre">
+  <div class="container">
+    <div class="about reveal">
+      <div class="about__photo">
+        <div class="card__placeholder card__placeholder--round">
+          <span>🙂</span>
+          <small>assets/foto.jpg</small>
+        </div>
+      </div>
+      <div class="about__text">
+        <span class="section__kicker">03 — Sobre</span>
+        <h2 class="section__title">Quem está por trás</h2>
+        <p>
+          <!-- TODO: parágrafo pessoal, 3–5 linhas -->
+          Escreva aqui quem você é, o que te move na ciência e tecnologia,
+          e onde você quer chegar. Mencione seu curso, a UFOP, e o tipo de
+          problema que você gosta de resolver.
+        </p>
+        <p>
+          Fora do código: [TODO: um toque pessoal — interesses, hobbies].
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTATO ============ -->
+<section class="section section--contact" id="contato">
+  <div class="container">
+    <div class="contact reveal">
+      <h2 class="contact__title">Vamos construir algo?</h2>
+      <p class="contact__sub">
+        Aberto a colaborações, pesquisa, hackathons e oportunidades.
+      </p>
+      <div class="contact__links">
+        <!-- TODO: preencher seus links reais -->
+        <a class="btn btn--primary" href="mailto:SEU@EMAIL.COM">E-mail</a>
+        <a class="btn btn--ghost" href="https://github.com/SEU-USUARIO" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn btn--ghost" href="https://linkedin.com/in/SEU-PERFIL" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn--ghost" href="assets/curriculo.pdf" target="_blank" rel="noopener">Currículo</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <span>© <span id="year">2026</span> Wander Fernandes</span>
+    <span class="footer__made">Feito com HTML, CSS e JS puro</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
