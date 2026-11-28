@@ -31,6 +31,7 @@
     <nav class="nav__links" aria-label="Navegação principal">
       <a href="#projetos">Projetos</a>
       <a href="#pesquisa">Pesquisa</a>
+      <a href="#documentos">Documentos</a>
       <a href="#sobre">Sobre</a>
       <a href="#contato" class="nav__cta">Contato</a>
     </nav>
@@ -58,10 +59,10 @@
     </h1>
 
     <p class="hero__lead reveal">
-      <!-- TODO: 2 linhas sobre você. Ex: curso, universidade, área de interesse -->
-      Estudante de [SEU CURSO] na UFOP. Trabalho na fronteira entre pesquisa
-      científica e desenvolvimento de software — de hackathons internacionais
-      a iniciação científica.
+      Estudante de <strong>Física — Bacharelado</strong> na Universidade Federal de
+      Ouro Preto. Trabalho na fronteira entre pesquisa científica e
+      desenvolvimento de soluções — de materiais bidimensionais em laboratório
+      a hackathons internacionais.
     </p>
 
     </div>
@@ -249,58 +250,173 @@
       </div>
       <h2 class="section__title">Iniciação científica — UFOP</h2>
       <p class="section__sub">
-        Pesquisa acadêmica aplicada, com método, dados e resultados reproduzíveis.
+        Pesquisa experimental em materiais bidimensionais, feita durante o
+        Bacharelado em Física, no Departamento de Física da UFOP.
       </p>
     </header>
 
     <div class="research reveal">
       <div class="research__main">
-        <span class="pill pill--science">Universidade Federal de Ouro Preto</span>
+        <span class="pill pill--science">Física — Bacharelado · UFOP</span>
 
         <h3 class="research__title">
-          <!-- TODO: título da pesquisa -->
-          [TÍTULO DA SUA PESQUISA]
+          Identificação por microscopia óptica do número de camadas
+          em amostras de poucas camadas de materiais esfoliáveis
         </h3>
 
         <p class="research__meta">
-          <!-- TODO -->
-          Orientação: [NOME DO ORIENTADOR] · Período: [MÊS/ANO – MÊS/ANO] ·
-          Área: [ÁREA]
+          Orientação: <strong>Profa. Juliana Caldeira Brant</strong> ·
+          Novembro de 2024 a setembro de 2025 ·
+          Programa de Iniciação à Pesquisa (PIP), financiado pela UFOP ·
+          Departamento de Física, ICEB
         </p>
+
+        <figure class="research__figure">
+          <img src="assets/ic-flocos.jpg"
+               alt="Imagens de microscopia óptica de três flocos de dissulfeto de molibdênio sobre gel-pak, com regiões numeradas e seus valores de contraste">
+          <figcaption>
+            Flocos de MoS₂ sobre gel-pak. Cada região numerada tem o contraste
+            medido em relação ao substrato.
+          </figcaption>
+        </figure>
 
         <div class="research__text">
           <h4>Objetivo</h4>
-          <p>[TODO: qual pergunta a pesquisa buscou responder]</p>
+          <p>
+            Materiais bidimensionais como o grafeno e os dicalcogenetos de metais
+            de transição mudam de comportamento conforme o número de camadas, então
+            medir essa espessura é um passo obrigatório. As técnicas confiáveis —
+            AFM, Raman, microscopia eletrônica — são caras e demoradas. A pergunta
+            do trabalho: dá para identificar o número de camadas apenas pelo
+            <strong>contraste óptico</strong> da imagem de microscópio?
+          </p>
 
           <h4>Metodologia</h4>
-          <p>[TODO: como você fez — coleta de dados, experimentos, simulação, ferramentas]</p>
+          <p>
+            Preparo de amostras por esfoliação mecânica e mapeamento em microscópio
+            óptico. As imagens foram analisadas no <strong>ImageJ</strong>, extraindo
+            o perfil de intensidade de cada região e calculando o contraste pela
+            relação <em>C = 1 − I<sub>f</sub>/I<sub>s</sub></em>, entre a luz do floco
+            e a do substrato. As amostras de grafeno apresentaram contaminação por
+            resíduo de adesivo, o que inviabilizou o AFM — o trabalho seguiu com
+            MoS₂ e WS₂ em gel-pak. Em paralelo, espectroscopia Raman no Laboratório
+            Raman do Departamento de Física da UFOP, com ajuste de picos lorentzianos
+            no <strong>Fytik</strong> para medir a distância entre os modos
+            A<sub>1g</sub> e E<sub>2g</sub>.
+          </p>
 
           <h4>Resultados</h4>
-          <p>[TODO: o que você descobriu / entregou. Números ajudam muito aqui]</p>
+          <p>
+            Foram medidos 8 flocos de MoS₂ e 3 de WS₂, totalizando
+            <strong>40 regiões analisadas</strong>. O gráfico de contraste contra a
+            distância A<sub>1g</sub> − E<sub>2g</sub> revelou três agrupamentos
+            distintos, compatíveis com monocamadas, bicamadas e flocos mais espessos.
+            A conclusão é que o contraste óptico funciona como método rápido e
+            não destrutivo para distinguir mono e bicamadas — justamente a faixa em
+            que o Raman é confiável. Acima disso as respostas espectrais se
+            sobrepõem, e o passo seguinte é usar AFM para medir a espessura
+            diretamente. <strong>O projeto foi estendido por mais um ano.</strong>
+          </p>
         </div>
 
         <div class="card__stack">
-          <span class="chip">[Ferramenta 1]</span>
-          <span class="chip">[Ferramenta 2]</span>
+          <span class="chip">ImageJ</span>
+          <span class="chip">Fytik</span>
+          <span class="chip">Espectroscopia Raman</span>
+          <span class="chip">Microscopia óptica</span>
+          <span class="chip">Materiais 2D</span>
         </div>
 
         <div class="card__links">
-          <a href="#" class="link-btn" target="_blank" rel="noopener">Resumo / artigo (PDF) ↗</a>
+          <a href="assets/relatorio-ic.pdf" class="link-btn" target="_blank" rel="noopener">Relatório final (PDF) ↗</a>
         </div>
       </div>
 
       <aside class="research__side">
         <h4 class="research__side-title">Competências desenvolvidas</h4>
         <ul class="skills">
-          <!-- TODO: ajustar -->
-          <li>Método científico &amp; escrita acadêmica</li>
-          <li>Análise e visualização de dados</li>
-          <li>Programação aplicada à pesquisa</li>
-          <li>Trabalho em equipe multidisciplinar</li>
-          <li>Apresentação de resultados</li>
+          <li>Preparo e caracterização de amostras 2D</li>
+          <li>Microscopia óptica e análise de imagem</li>
+          <li>Espectroscopia Raman e ajuste de picos</li>
+          <li>Análise quantitativa de dados</li>
+          <li>Método científico e escrita acadêmica</li>
         </ul>
       </aside>
     </div>
+  </div>
+</section>
+
+<!-- ============ DOCUMENTOS ============ -->
+<section class="section" id="documentos">
+  <div class="container">
+    <header class="section__head reveal">
+      <div class="section__bar">
+        <span class="section__kicker">Documentos</span>
+        <span class="section__rule"></span>
+        <span class="section__num">03</span>
+      </div>
+      <h2 class="section__title">Arquivos dos projetos</h2>
+      <p class="section__sub">
+        Apresentações, relatório e materiais produzidos. Tudo aberto, sem cadastro.
+      </p>
+    </header>
+
+    <ul class="docs reveal">
+      <li class="doc">
+        <a class="doc__link" href="assets/relatorio-ic.pdf" target="_blank" rel="noopener">
+          <span class="doc__type">PDF</span>
+          <span class="doc__info">
+            <strong class="doc__name">Relatório Final de Iniciação Científica</strong>
+            <span class="doc__desc">Identificação do número de camadas por microscopia óptica · UFOP, 2025</span>
+          </span>
+          <span class="doc__meta">12 pág · 511 KB</span>
+        </a>
+      </li>
+
+      <li class="doc">
+        <a class="doc__link" href="assets/de-olho-no-fogo-apresentacao.pdf" target="_blank" rel="noopener">
+          <span class="doc__type">PDF</span>
+          <span class="doc__info">
+            <strong class="doc__name">De Olho no Fogo — Apresentação</strong>
+            <span class="doc__desc">Pitch do NASA Space Apps Challenge 2026 · equipe Space Uai</span>
+          </span>
+          <span class="doc__meta">7 slides · 5,0 MB</span>
+        </a>
+      </li>
+
+      <li class="doc">
+        <a class="doc__link" href="assets/rota-segura-apresentacao.pdf" target="_blank" rel="noopener">
+          <span class="doc__type">PDF</span>
+          <span class="doc__info">
+            <strong class="doc__name">Rota Segura — Apresentação</strong>
+            <span class="doc__desc">Pitch do Hackathon de Mineração do II SIMPEI · equipe Sinal Verde</span>
+          </span>
+          <span class="doc__meta">6 slides · 1,6 MB</span>
+        </a>
+      </li>
+
+      <li class="doc">
+        <a class="doc__link" href="assets/guia-sinal-verde.pdf" target="_blank" rel="noopener">
+          <span class="doc__type">PDF</span>
+          <span class="doc__info">
+            <strong class="doc__name">Guia Sinal Verde</strong>
+            <span class="doc__desc">Manual de segurança para barragem, deslizamento e enchente</span>
+          </span>
+          <span class="doc__meta">6 pág · 181 KB</span>
+        </a>
+      </li>
+
+      <li class="doc">
+        <a class="doc__link" href="assets/rota-segura-video.mp4" target="_blank" rel="noopener">
+          <span class="doc__type doc__type--video">MP4</span>
+          <span class="doc__info">
+            <strong class="doc__name">Rota Segura — Vídeo de demonstração</strong>
+            <span class="doc__desc">Como o alerta e a rota chegam ao morador</span>
+          </span>
+          <span class="doc__meta">20 s · 1,1 MB</span>
+        </a>
+      </li>
+    </ul>
   </div>
 </section>
 
@@ -315,7 +431,7 @@
         <div class="section__bar">
         <span class="section__kicker">Sobre mim</span>
         <span class="section__rule"></span>
-        <span class="section__num">03</span>
+        <span class="section__num">04</span>
       </div>
         <h2 class="section__title">Quem está por trás</h2>
         <p>
@@ -345,7 +461,6 @@
         <a class="btn btn--primary" href="mailto:SEU@EMAIL.COM">E-mail</a>
         <a class="btn btn--ghost" href="https://github.com/SEU-USUARIO" target="_blank" rel="noopener">GitHub</a>
         <a class="btn btn--ghost" href="https://linkedin.com/in/SEU-PERFIL" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="btn btn--ghost" href="assets/curriculo.pdf" target="_blank" rel="noopener">Currículo</a>
       </div>
     </div>
   </div>

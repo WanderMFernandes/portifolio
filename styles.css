@@ -484,3 +484,70 @@ a{ color:inherit; }
   .reveal{ opacity:1; transform:none; }
   html{ scroll-behavior:auto; }
 }
+
+/* ============ FIGURA DENTRO DA PESQUISA ============ */
+.research__figure{ margin:0 0 26px; }
+.research__figure img{
+  width:100%; border-radius:var(--radius-sm);
+  border:1px solid var(--c-line-soft);
+}
+.research__figure figcaption{
+  margin-top:10px; font-size:.78rem; color:var(--c-muted); line-height:1.5;
+}
+
+/* ============ DOCUMENTOS ============ */
+.docs{ list-style:none; padding:0; margin:0; display:grid; gap:10px; }
+
+.doc__link{
+  display:grid;
+  grid-template-columns:auto minmax(0,1fr) auto;
+  gap:20px; align-items:center;
+  padding:18px 22px;
+  background:var(--c-panel);
+  border:1px solid var(--c-line-soft);
+  border-radius:var(--radius);
+  text-decoration:none;
+  transition:border-color .25s, background .25s, transform .25s;
+}
+.doc__link:hover{
+  border-color:var(--c-orange);
+  background:var(--c-panel-2);
+  transform:translateX(4px);
+}
+
+.doc__type{
+  display:inline-flex; align-items:center; justify-content:center;
+  width:50px; height:50px; flex-shrink:0;
+  border-radius:var(--radius-sm);
+  background:rgba(240,110,74,.12);
+  border:1px solid var(--c-line);
+  color:var(--c-orange);
+  font-family:var(--font-display); font-weight:700;
+  font-size:.66rem; letter-spacing:.08em;
+}
+.doc__type--video{
+  background:rgba(232,163,61,.12);
+  border-color:rgba(232,163,61,.3);
+  color:var(--c-amber);
+}
+
+.doc__info{ display:flex; flex-direction:column; gap:3px; min-width:0; }
+.doc__name{
+  font-family:var(--font-display); font-weight:600;
+  font-size:.98rem; color:var(--c-text); letter-spacing:-.01em;
+}
+.doc__desc{ font-size:.84rem; color:var(--c-text-2); line-height:1.5; }
+
+.doc__meta{
+  font-size:.68rem; letter-spacing:.14em; text-transform:uppercase;
+  color:var(--c-muted); white-space:nowrap; flex-shrink:0;
+}
+.doc__link::after{
+  content:'↗'; position:absolute; opacity:0;
+}
+
+@media (max-width:640px){
+  .doc__link{ grid-template-columns:auto minmax(0,1fr); gap:14px; padding:16px; }
+  .doc__meta{ grid-column:2; font-size:.64rem; }
+  .doc__link:hover{ transform:none; }
+}
