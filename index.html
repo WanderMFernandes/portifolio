@@ -13,7 +13,8 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#1b1310">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -43,13 +44,9 @@
 
 <!-- ============ HERO ============ -->
 <section class="hero" id="top">
-  <div class="hero__blobs" aria-hidden="true">
-    <span class="blob blob--1"></span>
-    <span class="blob blob--2"></span>
-    <span class="blob blob--3"></span>
-  </div>
-
   <div class="container hero__inner">
+   <div class="hero__top">
+    <div>
     <p class="hero__eyebrow reveal">
       <span class="pill pill--live">Disponível para projetos</span>
     </p>
@@ -66,6 +63,13 @@
       científica e desenvolvimento de software — de hackathons internacionais
       a iniciação científica.
     </p>
+
+    </div>
+
+    <div class="hero__avatar reveal">
+      <img src="assets/foto.jpg" alt="Retrato de Wander Fernandes">
+    </div>
+   </div>
 
     <div class="hero__actions reveal">
       <a href="#projetos" class="btn btn--primary">Ver projetos</a>
@@ -93,7 +97,11 @@
 <section class="section" id="projetos">
   <div class="container">
     <header class="section__head reveal">
-      <span class="section__kicker">01 — Hackathons</span>
+      <div class="section__bar">
+        <span class="section__kicker">Hackathons</span>
+        <span class="section__rule"></span>
+        <span class="section__num">01</span>
+      </div>
       <h2 class="section__title">Projetos de hackathon</h2>
       <p class="section__sub">
         Soluções construídas sob pressão, em equipe, do problema ao protótipo funcional.
@@ -234,7 +242,11 @@
 <section class="section section--alt" id="pesquisa">
   <div class="container">
     <header class="section__head reveal">
-      <span class="section__kicker">02 — Pesquisa</span>
+      <div class="section__bar">
+        <span class="section__kicker">Pesquisa</span>
+        <span class="section__rule"></span>
+        <span class="section__num">02</span>
+      </div>
       <h2 class="section__title">Iniciação científica — UFOP</h2>
       <p class="section__sub">
         Pesquisa acadêmica aplicada, com método, dados e resultados reproduzíveis.
@@ -297,13 +309,14 @@
   <div class="container">
     <div class="about reveal">
       <div class="about__photo">
-        <div class="card__placeholder card__placeholder--round">
-          <span>🙂</span>
-          <small>assets/foto.jpg</small>
-        </div>
+        <img src="assets/foto.jpg" alt="Retrato de Wander Fernandes">
       </div>
       <div class="about__text">
-        <span class="section__kicker">03 — Sobre</span>
+        <div class="section__bar">
+        <span class="section__kicker">Sobre mim</span>
+        <span class="section__rule"></span>
+        <span class="section__num">03</span>
+      </div>
         <h2 class="section__title">Quem está por trás</h2>
         <p>
           <!-- TODO: parágrafo pessoal, 3–5 linhas -->
