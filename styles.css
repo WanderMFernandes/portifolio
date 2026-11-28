@@ -551,3 +551,7 @@ a{ color:inherit; }
   .doc__meta{ grid-column:2; font-size:.64rem; }
   .doc__link:hover{ transform:none; }
 }
+
+.contact__mail{ margin:-18px 0 28px; font-size:.95rem; }
+.contact__mail a{ color:var(--c-orange); text-decoration:none; border-bottom:1px solid rgba(240,110,74,.35); }
+.contact__mail a:hover{ border-bottom-color:var(--c-orange); }
